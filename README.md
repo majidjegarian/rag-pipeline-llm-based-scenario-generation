@@ -6,7 +6,7 @@ Retrieval-augmented question answering over the ASAM OpenSCENARIO V1.1.0 User Gu
 
 ## About the PhD thesis
 
-This repository is a component of my PhD thesis at the Institute of Product Engineering (IPEK), Karlsruhe Institute of Technology (KIT). The thesis develops an end-to-end framework that uses large language models to turn a natural-language request, such as *"design a critical scenario at an intersection"*, into a simulation-ready driving scenario for validating automated vehicles. A chatbot passes the request to three modules. The **Scenario Designer** creates an abstract scenario with actors, behaviors and environment. The **Scenario Developer** refines it into a parameter-complete concrete scenario. The **Scenario Compiler** writes standard-compliant ASAM OpenSCENARIO (.xosc) and OpenDRIVE (.xodr) files. The Scenario Developer is an AI agent that combines chain-of-thought reasoning with retrieval: it derives a step-by-step guideline from the standard, queries the documentation whenever its knowledge is insufficient, and applies the guideline to the abstract scenario. Because the standard is retrieved rather than hard-coded, the framework can follow different standards and versions. The approach is published in the IAVVC 2025 paper listed under [Citation](#citation).
+This repository is a component of my PhD thesis at the Institute of Product Engineering (IPEK), Karlsruhe Institute of Technology (KIT). The thesis develops an end-to-end framework that uses large language models to turn a natural-language request, such as *"design a critical scenario at an intersection"*, into a simulation-ready driving scenario for validating automated vehicles. A chatbot passes the request to three modules. The **Scenario Designer** creates an abstract scenario with actors, behaviors and environment. The **Scenario Developer** refines it into a parameter-complete concrete scenario. The **Scenario Compiler** writes standard-compliant ASAM OpenSCENARIO (.xosc) and OpenDRIVE (.xodr) files. The Scenario Developer is an AI agent that combines chain-of-thought reasoning with retrieval: it derives a step-by-step guideline from the standard, queries the documentation whenever its knowledge is insufficient, and applies the guideline to the abstract scenario. Because the standard is retrieved rather than hard-coded, the framework can follow different standards and versions. The framework and the Scenario Developer are published at IAVVC 2025, and the Scenario Compiler at SII 2026 (see [Publications](#publications)).
 
 ![Framework overview](docs/images/framework_overview.png)
 
@@ -151,15 +151,30 @@ python -m unittest
 
 The tests need no Ollama server or model download. They cover the retrievers, engine, metrics, question parsing, chunker and index consistency.
 
-## Citation
+## Publications
+
+The thesis framework is described in the following papers. If you use this work, please cite them.
+
+- M. Jegarian, S. Hanifehbakkheyrabadi, J. Freyer, K. Bause and T. Düser, "Integrating RAG and Reasoning for the Realization of a Concrete Driving Scenario within an LLM-Based Framework," *2025 IEEE International Automated Vehicle Validation Conference (IAVVC)*, 2025. [doi:10.1109/IAVVC61942.2025.11219551](https://doi.org/10.1109/IAVVC61942.2025.11219551)
+- M. Jegarian, A. K. Esfahani, K. Bause and T. Düser, "A LLM-Assisted Compiler for Generating Standard-Compliant Driving Scenarios from Natural Language," *2026 IEEE/SICE International Symposium on System Integration (SII)*, pp. 1161–1167, 2026. [doi:10.1109/SII64115.2026.11404441](https://doi.org/10.1109/SII64115.2026.11404441)
 
 ```bibtex
 @inproceedings{jegarian2025rag,
   title     = {Integrating RAG and Reasoning for the Realization of a Concrete Driving Scenario within an LLM-Based Framework},
   author    = {Jegarian, Majid and Hanifehbakkheyrabadi, Shahrzad and Freyer, Jonas and Bause, Katharina and D{\"u}ser, Tobias},
   booktitle = {2025 IEEE International Automated Vehicle Validation Conference (IAVVC)},
+  pages     = {1--8},
   year      = {2025},
   doi       = {10.1109/IAVVC61942.2025.11219551}
+}
+
+@inproceedings{jegarian2026compiler,
+  title     = {A LLM-Assisted Compiler for Generating Standard-Compliant Driving Scenarios from Natural Language},
+  author    = {Jegarian, Majid and Esfahani, Amir K. and Bause, Katharina and D{\"u}ser, Tobias},
+  booktitle = {2026 IEEE/SICE International Symposium on System Integration (SII)},
+  pages     = {1161--1167},
+  year      = {2026},
+  doi       = {10.1109/SII64115.2026.11404441}
 }
 ```
 
