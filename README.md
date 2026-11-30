@@ -10,7 +10,7 @@ This repository is a component of my PhD thesis at the Institute of Product Engi
 
 ![Framework overview](docs/images/framework_overview.png)
 
-This repository contains the **RAG subsystem**, which supplies the framework with knowledge from the ASAM OpenSCENARIO documentation. Its benchmark and dashboards are in a separate repository: [rag-evaluation-pipeline-llm-based-scenario-generation](https://github.com/majidjegarian/rag-evaluation-pipeline-llm-based-scenario-generation).
+This repository contains the **RAG subsystem**, which supplies the framework with knowledge from the ASAM OpenSCENARIO documentation. Its benchmark and dashboards are in a separate repository: [rag-evaluation-pipeline-llm-based-scenario-generation](https://github.com/majidjegarian/rag-evaluation-pipeline-llm-based-scenario-generation). The Scenario Compiler is in [scenario-compiler-llm-based-scenario-generation](https://github.com/majidjegarian/scenario-compiler-llm-based-scenario-generation).
 
 > **Why this repository is new:** the main thesis project is confidential and hosted on a private Git server. This repository and other components were prepared separately for public access, so their commit history starts recently.
 
