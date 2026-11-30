@@ -1,5 +1,17 @@
 # RAG Pipeline for LLM-Based Scenario Generation (ASAM OpenSCENARIO)
 
+[![tests](https://github.com/majidjegarian/rag-pipeline-llm-based-scenario-generation/actions/workflows/tests.yml/badge.svg)](https://github.com/majidjegarian/rag-pipeline-llm-based-scenario-generation/actions/workflows/tests.yml)
+[![python: 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![paper: IAVVC 2025](https://img.shields.io/badge/paper-IAVVC%202025-b31b1b)](https://doi.org/10.1109/IAVVC61942.2025.11219551)
+
+[![RAG: retrieval-augmented generation](https://img.shields.io/badge/RAG-retrieval--augmented%20generation-6f42c1)](#how-it-works)
+[![embeddings: BGE-large | sentence-transformers](https://img.shields.io/badge/embeddings-BGE--large%20%7C%20sentence--transformers-FFD21E?logo=huggingface)](#how-it-works)
+[![retrieval: MMR | VRSD reranking](https://img.shields.io/badge/retrieval-MMR%20%7C%20VRSD%20reranking-1f6feb)](#how-it-works)
+[![local LLMs: Llama 3.1 | Mistral | DeepSeek-R1](https://img.shields.io/badge/local%20LLMs-Llama%203.1%20%7C%20Mistral%20%7C%20DeepSeek--R1-0467DF?logo=meta&logoColor=white)](#how-it-works)
+[![Streamlit: chat and evaluation apps](https://img.shields.io/badge/Streamlit-chat%20and%20evaluation%20apps-FF4B4B?logo=streamlit&logoColor=white)](#web-apps)
+[![ASAM: OpenSCENARIO](https://img.shields.io/badge/ASAM-OpenSCENARIO-555)](#how-it-works)
+
 Retrieval-augmented question answering over the ASAM OpenSCENARIO V1.1.0 User Guide, using local LLMs.
 
 **[Watch the demo video](https://drive.google.com/file/d/1_VoNuxFjbxbEpOaoTVvfij5bcSr15kp2/view?usp=sharing)**: the chat app answering questions about the standard, with retrieved passages and a comparison of models and retrievers.
@@ -10,7 +22,7 @@ This repository is a component of my PhD thesis at the Institute of Product Engi
 
 ![Framework overview](docs/images/framework_overview.png)
 
-This repository contains the **RAG subsystem**, which supplies the framework with knowledge from the ASAM OpenSCENARIO documentation. Its benchmark and dashboards are in a separate repository: [rag-evaluation-pipeline-llm-based-scenario-generation](https://github.com/majidjegarian/rag-evaluation-pipeline-llm-based-scenario-generation). The Scenario Compiler is in [scenario-compiler-llm-based-scenario-generation](https://github.com/majidjegarian/scenario-compiler-llm-based-scenario-generation).
+This repository contains the **RAG subsystem**, which supplies the framework with knowledge from the ASAM OpenSCENARIO documentation. Its benchmark and dashboards are in a separate repository: [rag-evaluation-pipeline-llm-based-scenario-generation](https://github.com/majidjegarian/rag-evaluation-pipeline-llm-based-scenario-generation). The Scenario Compiler is in [scenario-compiler-llm-based-scenario-generation](https://github.com/majidjegarian/scenario-compiler-llm-based-scenario-generation). The Chatbot and Scenario Designer are in [scenario-designer-llm-based-scenario-generation](https://github.com/majidjegarian/scenario-designer-llm-based-scenario-generation).
 
 > **Why this repository is new:** the main thesis project is confidential and hosted on a private Git server. This repository and other components were prepared separately for public access, so their commit history starts recently.
 
