@@ -10,7 +10,7 @@ This repository is a component of my PhD thesis at the Institute of Product Engi
 
 ![Framework overview](docs/images/framework_overview.png)
 
-This repository contains the **RAG subsystem**, which supplies the framework with knowledge from the ASAM OpenSCENARIO documentation. Its benchmark and dashboards are in a separate repository: [asam-rag-evaluation](https://github.com/majidjegarian/asam-rag-evaluation).
+This repository contains the **RAG subsystem**, which supplies the framework with knowledge from the ASAM OpenSCENARIO documentation. Its benchmark and dashboards are in a separate repository: [rag-evaluation-pipeline-llm-based-scenario-generation](https://github.com/majidjegarian/rag-evaluation-pipeline-llm-based-scenario-generation).
 
 > **Why this repository is new:** the main thesis project is confidential and hosted on a private Git server. This repository and other components were prepared separately for public access, so their commit history starts recently.
 
@@ -65,8 +65,8 @@ run.py               app launcher
 Requires Python 3.10 or later (tested with 3.12) and [Ollama](https://ollama.com/).
 
 ```sh
-git clone https://github.com/majidjegarian/rag_pipeline_llm_based_scenario_generation_ASAM_OpenSCENARIO.git
-cd rag_pipeline_llm_based_scenario_generation_ASAM_OpenSCENARIO
+git clone https://github.com/majidjegarian/rag-pipeline-llm-based-scenario-generation.git
+cd rag-pipeline-llm-based-scenario-generation
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
