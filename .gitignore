@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+uv.lock
+
+# OS / editors
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+
+# Local settings
+.env
+.env.*
+.streamlit/secrets.toml
+
+# ASAM source document (copyright ASAM e.V.; download it yourself, see README)
+data/source/*
+!data/source/.gitkeep
+
+# Generated at runtime
+*.log
+*.tmp
+results/
+question_gen/output/
+question_webui/output/
+data/questions/sections/

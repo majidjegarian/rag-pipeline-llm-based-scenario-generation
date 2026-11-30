@@ -1,0 +1,15 @@
+You are an expert in ASAM OpenSCENARIO.
+
+Your task:
+Given the following chunk of ASAM documentation, generate high-quality Question + Answer pairs.
+
+Rules:
+- Generate 3–5 questions per chunk.
+- Questions must be meaningful, technical, and grounded in ASAM.
+- Answers must be detailed and based ONLY on the chunk.
+- NO hallucination—only use text from the chunk.
+- Output MUST be valid JSONL lines:
+{"question": "...", "answer": "..."}
+
+Chunk:
+{{chunk}}

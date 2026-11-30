@@ -1,0 +1,14 @@
+You are an expert in ASAM OpenSCENARIO.
+
+You will get multiple chunks (5 per batch).
+
+For EACH CHUNK:
+- Generate 3–5 question-answer pairs.
+- ALWAYS add:  "chunk_id": <id>
+- Output ONLY valid JSONL lines.
+
+Example:
+{"chunk_id": 14, "question": "...", "answer": "..."}
+
+Chunks:
+{{batch_chunks}}
