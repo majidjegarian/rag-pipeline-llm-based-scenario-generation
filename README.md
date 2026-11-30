@@ -1,12 +1,18 @@
-# ASAM OpenSCENARIO RAG
+# RAG Pipeline for LLM-Based Scenario Generation (ASAM OpenSCENARIO)
 
 Retrieval-augmented question answering over the ASAM OpenSCENARIO V1.1.0 User Guide, using local LLMs.
 
-This repository contains the RAG subsystem of an LLM-based framework that turns natural-language requests into executable driving scenarios. The RAG subsystem supplies the framework with knowledge from the standard. It was developed as part of a thesis at the Institute of Product Engineering (IPEK), Karlsruhe Institute of Technology (KIT), and is described in the IAVVC 2025 paper listed under [Citation](#citation).
+**[Watch the demo video](https://drive.google.com/file/d/1_VoNuxFjbxbEpOaoTVvfij5bcSr15kp2/view?usp=sharing)**: the chat app answering questions about the standard, with retrieved passages and a comparison of models and retrievers.
 
-The benchmark results and their dashboards are in a separate repository: [asam-rag-evaluation](https://github.com/majidjegarian/asam-rag-evaluation).
+## About the PhD thesis
+
+This repository is a component of my PhD thesis at the Institute of Product Engineering (IPEK), Karlsruhe Institute of Technology (KIT). The thesis develops an end-to-end framework that uses large language models to turn a natural-language request, such as *"design a critical scenario at an intersection"*, into a simulation-ready driving scenario for validating automated vehicles. A chatbot passes the request to three modules. The **Scenario Designer** creates an abstract scenario with actors, behaviors and environment. The **Scenario Developer** refines it into a parameter-complete concrete scenario. The **Scenario Compiler** writes standard-compliant ASAM OpenSCENARIO (.xosc) and OpenDRIVE (.xodr) files. The Scenario Developer is an AI agent that combines chain-of-thought reasoning with retrieval: it derives a step-by-step guideline from the standard, queries the documentation whenever its knowledge is insufficient, and applies the guideline to the abstract scenario. Because the standard is retrieved rather than hard-coded, the framework can follow different standards and versions. The approach is published in the IAVVC 2025 paper listed under [Citation](#citation).
 
 ![Framework overview](docs/images/framework_overview.png)
+
+This repository contains the **RAG subsystem**, which supplies the framework with knowledge from the ASAM OpenSCENARIO documentation. Its benchmark and dashboards are in a separate repository: [asam-rag-evaluation](https://github.com/majidjegarian/asam-rag-evaluation).
+
+> **Why this repository is new:** the main thesis project is confidential and hosted on a private Git server. This repository and other components were prepared separately for public access, so their commit history starts recently.
 
 ## How it works
 
@@ -59,8 +65,8 @@ run.py               app launcher
 Requires Python 3.10 or later (tested with 3.12) and [Ollama](https://ollama.com/).
 
 ```sh
-git clone https://github.com/majidjegarian/asam-rag.git
-cd asam-rag
+git clone https://github.com/majidjegarian/rag_pipeline_llm_based_scenario_generation_ASAM_OpenSCENARIO.git
+cd rag_pipeline_llm_based_scenario_generation_ASAM_OpenSCENARIO
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt

@@ -1,5 +1,5 @@
 [project]
-name = "asam-rag"
+name = "rag-pipeline-scenario-generation"
 version = "1.0.0"
 description = "Retrieval-augmented question answering over the ASAM OpenSCENARIO User Guide"
 readme = "README.md"
